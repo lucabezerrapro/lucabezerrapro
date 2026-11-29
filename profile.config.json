@@ -1,0 +1,70 @@
+{
+  "_ajuda": [
+    "Edite este arquivo e faça commit: a Action regenera o README.md e os SVGs.",
+    "github.username vazio = usa automaticamente o dono do repositório.",
+    "Ícones dos projetos/aprendizado: nomes do Lucide (lucide.dev) listados em scripts/lib/icons.mjs.",
+    "Logos da stack: slugs do Simple Icons listados em scripts/lib/icons.mjs (brands).",
+    "demo vazio = usa o campo Website do repositório; se também estiver vazio, aponta para o repo."
+  ],
+  "github": {
+    "username": "",
+    "branch": "main"
+  },
+  "name": "",
+  "banner": {
+    "subtitle": ["Full Stack Developer", "Software Engineering"]
+  },
+  "about": "I am a software developer from Brazil. I build web applications and learn English every day.",
+  "techStack": [
+    { "name": "React", "logo": "react" },
+    { "name": "Next.js", "logo": "nextdotjs" },
+    { "name": "TypeScript", "logo": "typescript" },
+    { "name": "Node.js", "logo": "nodedotjs" },
+    { "name": "MySQL", "logo": "mysql" },
+    { "name": "Tailwind CSS", "logo": "tailwindcss" }
+  ],
+  "projects": [
+    {
+      "name": "EduFlow",
+      "repo": "eduflow",
+      "icon": "graduation-cap",
+      "description": "A free course platform with YouTube integration, certificates and SEO.",
+      "demo": "https://eduflow.net.br"
+    },
+    {
+      "name": "Mercatus",
+      "repo": "mercatus",
+      "icon": "shopping-cart",
+      "description": "An e-commerce application with product management, cart and orders.",
+      "demo": ""
+    },
+    {
+      "name": "Korre",
+      "repo": "korre",
+      "icon": "zap",
+      "description": "A Twitter-inspired social network for entrepreneurs, built with Node.js.",
+      "demo": ""
+    },
+    {
+      "name": "Daily Dev Notes",
+      "repo": "daily-dev-notes",
+      "icon": "file-text",
+      "description": "A collection of notes, tips and learnings from my developer journey.",
+      "demo": ""
+    }
+  ],
+  "learning": [
+    { "name": "English for developers", "icon": "globe" },
+    { "name": "Software architecture", "icon": "layers" },
+    { "name": "Backend development", "icon": "server" }
+  ],
+  "connect": {
+    "text": "Let's talk, build something together or just share ideas about technology.",
+    "linkedin": "https://www.linkedin.com/in/lucasbezerra",
+    "portfolio": "https://lucasbezerra.dev",
+    "email": "lucasbezerra.dev@gmail.com"
+  },
+  "stats": {
+    "countPrivateContributions": true
+  }
+}
