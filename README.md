@@ -42,23 +42,7 @@ I am a software developer from Brazil. I build web applications and learn Englis
 <a href="https://github.com/lucasbezerra/korre"><img src="./assets/projects/korre-repo.svg" width="17.933%" align="top" alt="Korre: repository"></a><a href="https://github.com/lucasbezerra/korre"><img src="./assets/projects/korre-demo.svg" width="18.776%" align="top" alt="Korre: live demo"></a><a href="https://github.com/lucasbezerra/korre/stargazers"><img src="./assets/projects/korre-stars.svg" width="13.239%" align="top" alt="Korre: — stars"></a><a href="https://github.com/lucasbezerra/daily-dev-notes"><img src="./assets/projects/daily-dev-notes-repo.svg" width="18.656%" align="top" alt="Daily Dev Notes: repository"></a><a href="https://github.com/lucasbezerra/daily-dev-notes"><img src="./assets/projects/daily-dev-notes-demo.svg" width="18.776%" align="top" alt="Daily Dev Notes: live demo"></a><a href="https://github.com/lucasbezerra/daily-dev-notes/stargazers"><img src="./assets/projects/daily-dev-notes-stars.svg" width="12.517%" align="top" alt="Daily Dev Notes: — stars"></a>
 </p>
 
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lucasbezerra/lucasbezerra/main/assets/headings/learning-light.svg">
-    <img src="./assets/headings/learning.svg" width="100%" align="top" alt="Currently Learning">
-  </picture>
-</p>
 
-<p align="center">
-  <img src="./assets/learning.svg" width="100%" align="top" alt="Currently learning: English for developers, Software architecture, Backend development">
-</p>
-
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lucasbezerra/lucasbezerra/main/assets/github-stats-light.svg">
-    <img src="./assets/github-stats.svg" width="100%" align="top" alt="GitHub stats and contribution activity">
-  </picture>
-</p>
 
 <p>
   <picture>
